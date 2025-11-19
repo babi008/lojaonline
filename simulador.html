@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Preço</title>
+  <link rel="stylesheet" href="estilo/simulador.css">
+</head>
+<body>
+
+  <header class="topo">
+    <h1>Simulador de Preços</h1>
+    <a href="loja.html" class="btnVoltar">Voltar</a>
+  </header>
+
+  <main class="simulador-container">
+
+    <label for="produtoSelect">Escolha um produto:</label>
+    <select id="produtoSelect">
+      <option value="">Selecione...</option>
+    </select>
+
+    <button id="btnAdicionar" class="btn">Adicionar ao Simulador</button>
+
+    <div id="listaItens" class="lista-itens"></div>
+
+    <h2>Total da Compra: R$ <span id="totalCompra">0.00</span></h2>
+    <h3>Você economizou: R$ <span id="totalEconomia">0.00</span></h3>
+
+    <button id="btnLimpar" class="btn limpar">Limpar Simulação</button>
+
+  </main>
+
+  <!-- MÓDULOS OBRIGATÓRIOS PARA FIREBASE -->
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/simulador.js"></script>
+
+</body>
+</html>

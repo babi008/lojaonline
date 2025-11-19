@@ -1,0 +1,295 @@
+/* ===== NAV SUPERIOR (SOFT & ELEGANTE) ===== */
+
+
+header.topo h1 {
+  margin: 0;
+  padding: 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #444;
+  text-align: center;
+}
+
+header.topo .menu {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin-top: 10px;
+}
+
+header.topo .menu a {
+  text-decoration: none;
+  color: #444;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+/* Hover suave */
+header.topo .menu a:hover {
+  background: rgba(0,0,0,0.05);
+}
+
+/* Estado ativo (se quiser usar) */
+header.topo .menu a.active {
+  background: rgba(0,0,0,0.08);
+  font-weight: 600;
+  color: #222;
+}
+
+
+/* ===== Temas de coleção — versão SOFT ===== */
+
+/* ===== VERÃO ===== */
+.tema-verao {
+  --bg-primario: #FFF7D1;   /* creme suave */
+  --texto-primario: #4a3f35;
+  background: var(--bg-primario);
+  color: var(--texto-primario);
+}
+
+/* ===== INVERNO ===== */
+.tema-inverno {
+  --bg-primario: #E7EDF5;  /* azul gelo */
+  --texto-primario: #2f3841;
+  background: var(--bg-primario);
+  color: var(--texto-primario);
+}
+
+/* ===== OUTONO ===== */
+.tema-outono {
+  --bg-primario: #F8EDE3;  /* nude suave */
+  --texto-primario: #4d3d33;
+  background: var(--bg-primario);
+  color: var(--texto-primario);
+}
+
+/* ===== PRIMAVERA ===== */
+.tema-primavera {
+  --bg-primario: #FDF1F1;  /* rosa muito claro */
+  --texto-primario: #4a3a42;
+  background: var(--bg-primario);
+  color: var(--texto-primario);
+}
+
+/* ===== FIM DE ANO ===== */
+.tema-fimdeano {
+  --bg-primario: #F5F2E8;  /* bege claro */
+  --texto-primario: #4A4232;
+  background: var(--bg-primario);
+  color: var(--texto-primario);
+}
+
+/* ===== SURPRESA ===== */
+.tema-surpresa {
+  --bg-primario: #F3F0FF;  /* lavanda suave */
+  --texto-primario: #473d57;
+  background: var(--bg-primario);
+  color: var(--texto-primario);
+}
+
+/* ===== HEADER com tema ===== */
+.header-colecao {
+  padding: 32px 0;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.header-colecao h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.header-colecao p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+/* ===== CARD DO PRODUTO ===== */
+.card-produto {
+  position: relative;
+  background: white;
+  padding: 14px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: transform .2s ease;
+}
+
+.card-produto:hover {
+  transform: translateY(-4px);
+}
+
+.card-produto img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  background: #f8f8f8;
+  border-radius: 12px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+/* ===== CARDS EM TEMAS ===== */
+.tema-fimdeano .card-produto,
+.tema-inverno .card-produto,
+.tema-verao .card-produto,
+.tema-outono .card-produto,
+.tema-primavera .card-produto,
+.tema-surpresa .card-produto {
+  background: white;
+  color: #333;
+}
+
+/* ===== GALERIA ===== */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+/* ===== ETIQUETA PROMOÇÃO (versão soft) ===== */
+.etiqueta-promocao {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255, 110, 110, 0.9);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+@media (max-width: 600px) {
+  header.topo .menu {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  header.topo .menu a {
+    padding: 8px 12px;
+    font-size: 0.95rem;
+  }
+
+  header.topo h1 {
+    font-size: 1.3rem;
+  }
+}
+.btn-whatsapp {
+  display: block;
+  width: 20%;
+  background: #25D366;
+  color: white;
+  padding: 14px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: none;
+  cursor: pointer;
+  font-weight: 400;
+  transition: .3s;
+}
+
+.btn-whatsapp:hover {
+  background: #1DA851;
+}
+
+.btn-insta {
+  display: block;
+  width: 20%;
+  background: #d8338b;
+  color: white;
+  padding: 14px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  margin: 10px 0 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 400;
+  transition: .3s;
+}
+
+.btn-insta:hover {
+  background: #b6176e;
+}
+.area-envio {
+  margin: 25px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn-whatsapp, .btn-insta {
+  width: 35%;
+  padding: 14px;
+  font-size: 1.0rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: .3s ease;
+}
+
+/* WhatsApp */
+.btn-whatsapp {
+  background: #25D366;
+}
+.btn-whatsapp:hover {
+  background: #1DA851;
+}
+
+/* Instagram */
+.btn-insta {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+.btn-insta:hover {
+  filter: brightness(1.08);
+}
+
+.icon-wpp,
+.icon-insta {
+  width: 22px;
+  height: 22px;
+}
+.esgotado {
+  color: #b30000;
+  font-weight: 700;
+  margin: 6px 0;
+}
+
+.qtd-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qtd-btn {
+  background: #5b8def;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: 0.2s;
+}
+
+.qtd-btn:hover {
+  background: #4576db;
+}
+
+.qtd {
+  font-weight: 700;
+  font-size: 1.1rem;
+}

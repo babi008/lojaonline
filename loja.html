@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique Online</title>
+  <link rel="stylesheet" href="estilo/loja.css">
+</head>
+<body>
+
+  <!-- MENU SUPERIOR -->
+  <header class="topo">
+    <h1>Loja Online</h1>
+    <nav class="menu">
+      <a href="produtos.html">Produtos</a>
+      <a href="simulador.html">Simulador</a>
+      <a href="login.html">Admin</a>
+    </nav>
+  </header>
+
+  <!-- HEADER DINÂMICO POR COLEÇÃO -->
+  <header id="headerTema" class="header-colecao">
+    <div class="container">
+      <h1 id="tituloColecao">Boutique Moderna</h1>
+      <p id="subTituloColecao">Confira a nossa seleção</p>
+    </div>
+  </header>
+
+  <!-- GALERIA -->
+  <main class="container main-grid">
+    <section id="galeriaProdutos" class="galeria produtos-grid"></section>
+  </main>
+
+  <!-- ÁREA DE ENVIO DO PEDIDO -->
+  <div class="area-envio container">
+    <button id="btnEnviarWhatsapp" class="btn-whatsapp">
+      <img src="imgs/whats.svg" class="icon-wpp">  
+      Enviar pedido pelo WhatsApp
+    </button>
+
+    <button id="btnEnviarInsta" class="btn-insta">
+      <img src="imgs/insta.svg" class="icon-insta">
+      Enviar pelo Instagram
+    </button>
+  </div>
+
+  <!-- ORDEM CORRETA DOS SCRIPTS -->
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/home.js"></script>
+
+</body>
+</html>

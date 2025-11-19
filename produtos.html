@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos</title>
+  <link rel="stylesheet" href="estilo/produtos.css">
+</head>
+<body>
+
+  <header class="topo">
+    <h1>Catálogo de Produtos</h1>
+    <a href="loja.html" class="btnVoltar">Voltar à Loja</a>
+  </header>
+
+  <section class="filtros">
+    <label>
+      <input type="checkbox" id="filterPromo">
+      Mostrar apenas promoções
+    </label>
+  </section>
+
+  <main id="produtos-grid" class="produtos-grid"></main>
+
+  <!-- Scripts corretos -->
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/produtos.js"></script>
+
+</body>
+</html>
+
